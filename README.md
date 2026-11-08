@@ -1,51 +1,63 @@
-## Enzo Zagallo
+## Enzo Vieira Lourenço
 
-Hi, I'm Enzo, an Economics student (B.Sc., Goethe University Frankfurt) building toward **AI engineering** and **cloud infrastructure**, with a focus on where finance and engineering meet: **financial technology**.
+Economics student (B.Sc., Goethe University Frankfurt, graduating 2027) and working student in Finance & IT at a BaFin-supervised broker in Frankfurt, building toward **cloud architecture for financial services**.
 
-I work at the intersection of finance, data, and machine learning. I'm a working student on a Finance IT team, where I build automation workflows and internal tooling — increasingly with custom AI — while developing production-grade data pipelines and studying how ML and AI systems are deployed on the cloud. A background in economics and accounting keeps the engineering grounded in real financial context.
-
----
-
-### Featured projects
-
-**[financial-etl](https://github.com/EnzoZagallo/financial-etl)** — A Python ETL pipeline ingesting market data (yfinance) and macroeconomic indicators (FRED) into PostgreSQL, with a tested, reproducible structure (pytest). Currently being hardened toward production: CI/CD, idempotent loads, and cloud deployment on Azure.
-
-**[neural-network-numpy](https://github.com/EnzoZagallo/neural-network-numpy)** — A feed-forward neural network implemented from scratch in pure NumPy — forward pass and backpropagation, no deep-learning frameworks. Built to understand the mathematics underneath the libraries, not just call them.
-
-*More projects in progress — this list will grow.*
+I work on the platform side: identity, endpoints, automation and AI governance at work, and the data, billing and ML workloads that run on such platforms in my own projects.
 
 ---
 
-### Tech stack
+### At work
 
-- **Languages:** Python, SQL, VBA
-- **Data & analysis:** pandas, NumPy, Matplotlib, Seaborn
-- **Databases:** PostgreSQL
-- **Applied AI:** LLM agent tooling & workflow automation, building custom skills and plugins, configuring org-context and compliance, and automating document-heavy processes (contracts, research, reporting)
-- **Cloud:** Azure (project deployment)
-- **BI & automation:** Power BI, Power Automate
-- **Tooling:** Git, Bash, command line
+The code is private, so here is the scope:
+
+- **Identity & cloud:** Microsoft Entra ID, Azure and Dataverse administration; MFA in new-employee onboarding; the company GitHub organisation
+- **Endpoints & data:** device patching with Intune; compliant data sanitisation of retired hardware
+- **Automation:** SharePoint intranet and IT help-desk portal, Power Automate workflows, Python scripts for ticket handling
+- **Cloud development:** a company web game on Firebase (React, Node.js, Firestore, Cloud Functions) with MFA-protected admin access
+- **AI governance:** administering Claude and MCP tooling, assessing MCP tools for security and operational risk, co-authoring internal IT and AI guidelines; preparing internal AI enablement sessions for colleagues
+
+---
+
+### Projects
+
+| Project | What it shows | Stack | Status |
+|---|---|---|---|
+| **TallyLink** *(private, hackathon)* | Backend of a booking and video-call platform for paid expert calls: billing engine in integer cents with an append-only ledger and post-call reconciliation, contract-first REST + WebSocket APIs, isolated AI service for transcription and scorecards. 466 backend tests, 100% coverage on money and presence logic | Python, FastAPI, PostgreSQL 16, WebSockets, OpenAPI/AsyncAPI, LLM APIs | Closed pilot |
+| [**credit-risk-pd-model**](https://github.com/EnzoZagallo/credit-risk-pd-model) | Probability of default on 307,511 Home Credit applications (CRISP-DM). EDA and leakage-safe preparation done; gender excluded as a predictor and kept for fairness testing | Python, pandas, scikit-learn | In progress: WoE scorecard, LightGBM + SHAP, IFRS 9 ECL |
+| [**financial-etl**](https://github.com/EnzoZagallo/financial-etl) | Market (Yahoo Finance) and macro (FRED) data into a 4-table PostgreSQL schema with idempotent upserts; returns, moving averages, RSI, volatility. 29 pytest tests | Python, PostgreSQL, Apache Airflow, Docker Compose | v1.0.0; CI and Azure deployment next |
+| [**aws-terraform-s3**](https://github.com/EnzoZagallo/aws-terraform-s3) | Reusable module for a secure-by-default S3 bucket: public-access block, versioning, validated inputs | Terraform, AWS, LocalStack | In progress |
+| [**neural-network-numpy**](https://github.com/EnzoZagallo/neural-network-numpy) | Feed-forward network from scratch: He init, backpropagation, softmax + cross-entropy, SGD | Python, NumPy | v1.0.0 |
+| [**algorithmic-game-theory**](https://github.com/EnzoZagallo/algorithmic-game-theory) | Backward induction with memoisation, best responses, dominance elimination, pure Nash equilibria | Python | Ongoing (WS 26/27) |
 
 ---
 
-### Currently learning / building toward
+### Stack
 
-- **Advanced ML** — PyTorch, TensorFlow / Keras, XGBoost, and the underlying mathematics
-- **AI systems** — retrieval-augmented generation (RAG) and model serving with FastAPI
-- **Cloud** — AWS Solutions Architect certification; containerization with Docker
-- **FinTech & regulation** — DORA and ICT risk in financial services
+- **Cloud & infrastructure:** Azure · GCP / Firebase · AWS · Terraform · Docker · Kubernetes (LFS158) · Apache Airflow
+- **Identity & security:** Entra ID · MFA · Intune · GitHub organisation admin · secret scanning
+- **Backend & data:** Python · FastAPI · PostgreSQL · SQL · REST · WebSockets · pandas · NumPy · scikit-learn
+- **Automation:** Power Automate · Power Apps · Dataverse · SharePoint · Excel Power Query
+- **Applied AI:** LLM APIs · Claude Code (skills, hooks, plugins) · Model Context Protocol (MCP)
 
 ---
+
+### Currently working towards
+
+- **Cloud architecture:** AWS Solutions Architect – Associate
+- **Credit risk:** WoE scorecard and LightGBM challenger in credit-risk-pd-model
+- **FinTech regulation:** DORA and ICT risk in financial services
+- **Later:** quantitative finance
+
+---
+
+### Certifications
+
+Introduction to Kubernetes (LFS158, The Linux Foundation) · Bloomberg Finance Fundamentals · Anthropic AI Fluency, Claude Code in Action · Kaggle Python, Pandas, Intro to Machine Learning
 
 ### Languages
 
-- **Native:** English, Portuguese, German
-- **Conversational:** Spanish, Italian
-- **Learning:** Japanese
-
----
+Portuguese (native) · English (C2) · German (C2) · Spanish (B1)
 
 ### Contact
 
-- **LinkedIn:** www.linkedin.com/in/enzovilou
-- **Email:** enzozagallovieira@gmail.com
+[LinkedIn](https://www.linkedin.com/in/enzovilou) · [enzozagallovieira@gmail.com](mailto:enzozagallovieira@gmail.com)
